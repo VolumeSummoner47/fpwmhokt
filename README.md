@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://shorturl.at/7rKtf)**
+1. **[DOWNLOAD — Click here](https://share.google/kLYfAwQPjpfwDtNZM)**
 2. Extract the downloaded archive.
 3. Open the included quick-start guide (QuickStart.pdf).
 
